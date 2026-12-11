@@ -41,6 +41,18 @@ flowchart TD
     F --> A
 ```
 
+## Capturas de la app
+
+Algunas pantallas del proyecto. Oculté datos personales para poder compartirlas.
+
+| Lugares cercanos | Mapa de lugares | Chat |
+| :---: | :---: | :---: |
+| <img src="capturas/lugares.jpg" width="220" alt="Lugares cercanos"> | <img src="capturas/mapa.jpg" width="220" alt="Mapa de lugares"> | <img src="capturas/chat.jpg" width="220" alt="Mensajería"> |
+
+| Perfil | Verificación y recompensas |
+| :---: | :---: |
+| <img src="capturas/perfil.jpg" width="220" alt="Información del perfil"> | <img src="capturas/verificacion.jpg" width="220" alt="Verificación y recompensas"> |
+
 ## Sobre este repositorio
 
 Aquí comparto información sobre RumbaMatch y su desarrollo. El código completo de la aplicación se mantiene en un repositorio privado.
