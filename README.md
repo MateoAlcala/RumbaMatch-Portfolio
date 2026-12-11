@@ -27,6 +27,20 @@ El proyecto también me ha servido para aprender y familiarizarme con tecnologí
 
 La aplicación está organizada en pantallas, modelos, repositorios y servicios. También cuenta con pruebas y herramientas de diagnóstico de Firebase.
 
+## Cómo está organizada la app
+
+```mermaid
+flowchart TD
+    A[Aplicación Flutter / Dart] --> B[Firebase Authentication]
+    A --> C[Cloud Firestore]
+    A --> D[Firebase Storage]
+    A --> E[Cloud Functions: TypeScript / Node.js]
+    E --> C
+    E --> D
+    E --> F[Notificaciones FCM]
+    F --> A
+```
+
 ## Sobre este repositorio
 
 Aquí comparto información sobre RumbaMatch y su desarrollo. El código completo de la aplicación se mantiene en un repositorio privado.
