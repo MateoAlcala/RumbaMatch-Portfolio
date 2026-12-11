@@ -1,61 +1,34 @@
-# RumbaMatch | Portafolio de desarrollo de software
+# RumbaMatch
 
-**Mateo Alcalá Olmos** · Ingeniería de Sistemas · Sincelejo, Colombia  
-[Perfil de GitHub](https://github.com/MateoAlcala)
+Hola, soy Mateo Alcalá, ingeniero de sistemas de Sincelejo, Colombia.
 
-## Sobre el proyecto
+RumbaMatch es una aplicación móvil en la que he venido trabajando como proyecto personal. La idea es que las personas puedan conocer gente, encontrar lugares para salir y comunicarse entre ellas.
 
-RumbaMatch es un proyecto personal de una aplicación móvil de conexión social. Reúne interfaces de usuario, perfiles, descubrimiento de personas y lugares, mensajería, geolocalización y servicios en la nube.
+El proyecto también me ha servido para aprender y familiarizarme con tecnologías que no había utilizado antes.
 
-Este repositorio presenta el proyecto con fines de portafolio profesional. El código fuente de la aplicación original permanece privado.
+## ¿Qué tiene la aplicación?
 
-## Funcionalidades del proyecto
+- Registro, inicio de sesión y perfiles de usuario.
+- Chat, conexiones entre usuarios y envío de contenido multimedia.
+- Mapa de lugares cercanos y geolocalización.
+- Notificaciones, verificación de usuarios y sistema de recompensas.
+- Panel de administración y moderación.
 
-- Registro, inicio de sesión y gestión de perfiles.
-- Descubrimiento, mapas y geolocalización.
-- Solicitudes de conexión y mensajería en tiempo real.
-- Gestión de contenido multimedia y notificaciones.
-- Panel administrativo, moderación y verificación de identidad.
+## Tecnologías utilizadas
 
-## Tecnologías utilizadas en el proyecto
-
-| Área | Tecnologías |
+| Parte del proyecto | Tecnologías |
 | --- | --- |
-| Frontend móvil | Flutter, Dart |
-| Backend | TypeScript, Node.js 22, Firebase Cloud Functions |
-| Datos y autenticación | Cloud Firestore (NoSQL), Firebase Authentication |
-| Archivos | Firebase Storage |
-| Comunicación y notificaciones | Socket.IO (cliente), Firebase Cloud Messaging |
-| Seguridad | Firebase App Check, reglas de Firestore y Storage |
-| Diagnóstico | Firebase Crashlytics y Analytics |
-| Herramientas | Git, GitHub, Firebase CLI, Flutter Test, emuladores de Firebase |
+| Aplicación móvil | Flutter y Dart |
+| Backend | TypeScript, Node.js y Firebase Cloud Functions |
+| Base de datos y archivos | Cloud Firestore y Firebase Storage |
+| Autenticación y seguridad | Firebase Authentication, App Check y reglas de acceso |
+| Comunicación | Socket.IO (cliente) y Firebase Cloud Messaging |
+| Herramientas | Git, GitHub y Firebase CLI |
 
-## Arquitectura general
+La aplicación está organizada en pantallas, modelos, repositorios y servicios. También cuenta con pruebas y herramientas de diagnóstico de Firebase.
 
-```mermaid
-flowchart TD
-    A[Aplicación Flutter / Dart] --> B[Firebase Authentication]
-    A --> C[Cloud Firestore]
-    A --> D[Firebase Storage]
-    A --> E[Cloud Functions: TypeScript / Node.js]
-    E --> C
-    E --> D
-    E --> F[Notificaciones FCM]
-    F --> A
-```
+## Sobre este repositorio
 
-La aplicación separa las pantallas y componentes visuales de los modelos, repositorios y servicios. El backend utiliza funciones en la nube para gestionar operaciones de negocio. El proyecto incluye configuración de reglas de acceso, índices y pruebas unitarias y de integración con emuladores.
+Aquí comparto información sobre RumbaMatch y su desarrollo. El código completo de la aplicación se mantiene en un repositorio privado.
 
-## Mi enfoque profesional
-
-RumbaMatch forma parte de mi experiencia práctica en proyectos personales. Actualmente estoy fortaleciendo mis fundamentos de programación y mi autonomía técnica, con interés en oportunidades junior de desarrollo frontend móvil, backend y full stack.
-
-Durante el proyecto he recurrido a documentación técnica, investigación de soluciones y herramientas de desarrollo asistido. Mi objetivo es seguir aprendiendo, comprender mejor la arquitectura y adquirir experiencia trabajando en equipo.
-
-## Demostración y código
-
-Este portafolio documenta el proyecto sin publicar el código privado ni datos de usuarios. Una demostración de las funcionalidades puede coordinarse durante un proceso de selección. Las capturas o videos podrán incorporarse cuando estén disponibles y revisados para proteger la privacidad de los usuarios.
-
----
-
-**Mateo Alcalá Olmos** · Ingeniero de Sistemas · [GitHub](https://github.com/MateoAlcala)
+[Mi perfil de GitHub](https://github.com/MateoAlcala)
